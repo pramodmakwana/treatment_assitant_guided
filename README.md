@@ -1,4 +1,4 @@
-# Treatment Guideline Assistant
+    # Treatment Guideline Assistant
 
 A GenAI clinical decision-support prototype that retrieves treatment protocol guidance for adults
 with type 2 diabetes, hypertension and chronic kidney disease, checks drug-safety concerns, and drafts
